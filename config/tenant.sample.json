@@ -1,0 +1,24 @@
+{
+  "tenantId": "<TENANT_ID>",
+  "organizationName": "Contoso",
+  "reportOutputPath": "output",
+  "staleDeviceDays": 90,
+  "workloads": [
+    "ManagedDevices",
+    "DeviceCompliance",
+    "ConfigurationProfiles",
+    "DetectedApps",
+    "AppAssignments",
+    "StaleDevices",
+    "Enrollment",
+    "EndpointSummary"
+  ],
+  "graphScopes": [
+    "DeviceManagementManagedDevices.Read.All",
+    "DeviceManagementConfiguration.Read.All",
+    "DeviceManagementApps.Read.All",
+    "Device.Read.All",
+    "Directory.Read.All",
+    "User.Read.All"
+  ]
+}

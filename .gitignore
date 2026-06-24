@@ -1,0 +1,14 @@
+config/tenant.json
+config/*.local.json
+output/*
+!output/.gitkeep
+*.csv
+*.log
+*.json.local
+*.pfx
+*.cer
+*.pem
+*.key
+.vscode/
+.DS_Store
+Thumbs.db
